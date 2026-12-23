@@ -1,0 +1,213 @@
+.page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 32px 24px 96px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: center;
+}
+
+.controlGroup {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.segmented {
+  display: flex;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: var(--wash);
+  padding: 3px;
+  gap: 2px;
+}
+
+.segBtn {
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  font: 600 13px/1 var(--font-display);
+  color: var(--mut);
+  text-transform: capitalize;
+}
+
+.segBtn[data-active="true"] {
+  background: var(--teal);
+  color: var(--onteal);
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sectionHead {
+  margin-bottom: 20px;
+}
+
+.swatchGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+
+.swatch {
+  border-radius: 28px;
+  padding: 22px 22px 20px;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.stageStrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.typeHero {
+  background: var(--deep);
+  color: #eafbf6;
+  border-radius: 28px;
+  padding: 32px 28px;
+}
+
+.kitRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.sheetDemoWrap {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(5, 20, 22, 0.35);
+  z-index: 40;
+  padding: 0;
+}
+
+.patternStage {
+  background: var(--stage);
+  color: var(--on);
+  border-radius: 28px;
+  padding: 28px 24px;
+}
+
+.patternGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 18px;
+}
+
+.patternCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tabBarDemo {
+  max-width: 420px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.motionList {
+  margin: 0 0 8px;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+}
+
+.motionDemoRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 20px;
+}
+
+.motionDemo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 180px;
+  text-align: center;
+}
+
+.motionDemoStage {
+  width: 112px;
+  height: 112px;
+  border-radius: 24px;
+  background: var(--wash);
+  display: grid;
+  place-items: center;
+}
+
+.contrastGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.contrastTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.contrastTable th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--mut);
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contrastTable td {
+  padding: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.typeTable {
+  display: grid;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.typeRow {
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) 2fr;
+  gap: 16px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
